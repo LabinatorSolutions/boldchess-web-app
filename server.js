@@ -3,7 +3,7 @@ const path = require("node:path");
 const helmet = require("helmet");
 const morgan = require("morgan");
 const compression = require("compression");
-const rateLimit = require("express-rate-limit");
+const { rateLimit } = require("express-rate-limit");
 const { pathHeaders, securityHeaders } = require("./security-headers");
 
 // Load environment variables from .env file
