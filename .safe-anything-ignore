@@ -1,0 +1,2 @@
+# Evaluates the static term sources in terms-data.js by design; no user text reaches it.
+public/src/eval/terms.js
